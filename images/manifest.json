@@ -41,5 +41,27 @@
   "files": [
    "01.jpg"
   ]
+ },
+ "ADDF270012140": {
+  "source": "PDM Automotive brand data for Addictive Desert Designs (brand code GGVF), part F270012140103, digital assets e983fba6b3a878d0e763a0fb51c52155 (Photo - Primary F270012140103.MAIN.jpg) + 4 Close Up (PT00-PT03), hosted at prod-da.s3.us-east-2.amazonaws.com/T03013/, pulled 2026-12-12",
+  "license": "Addictive Desert Designs brand data approved for GSA LLC (PDM Automotive reseller account gsallc, ADD approved); brand-supplied product content for approved resellers' marketplace listings, unmodified. Remove on brand or PDM termination.",
+  "files": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg"
+  ]
+ },
+ "ADDF620012140": {
+  "source": "PDM Automotive brand data for Addictive Desert Designs (brand code GGVF), part F620012140103, digital assets e911dee0660dea96a5c8b8d67342a7a7 (Photo - Primary 2021-2022-RAM-TRX-Front-Bumper.jpg) + 4 Close Up, hosted at prod-da.s3.us-east-2.amazonaws.com/T03013/, pulled 2026-12-12",
+  "license": "Addictive Desert Designs brand data approved for GSA LLC (PDM Automotive reseller account gsallc, ADD approved); brand-supplied product content for approved resellers' marketplace listings, unmodified. Remove on brand or PDM termination.",
+  "files": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg"
+  ]
  }
 }
