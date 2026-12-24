@@ -1,0 +1,146 @@
+{
+  "images/site/kitchen-1.jpg": {
+    "source": "https://unsplash.com/photos/various-kitchen-utensils-hanging-on-a-rack-6opeXy387bE",
+    "author": "Margo Evardson",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      1200,
+      800
+    ]
+  },
+  "images/site/outdoor-1.jpg": {
+    "source": "https://unsplash.com/photos/white-yellow-and-blue-dome-tent-near-green-hammock-RMicIhNOOIg",
+    "author": "Laura Pluth",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      1200,
+      800
+    ]
+  },
+  "images/site/tools-1.jpg": {
+    "source": "https://unsplash.com/photos/various-woodworking-tools-neatly-arranged-on-a-dark-wall-WWLuyDP3t1U",
+    "author": "Minh Đức",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      1200,
+      800
+    ]
+  },
+  "images/site/garden-1.jpg": {
+    "source": "https://unsplash.com/photos/a-row-of-yellow-garden-tools-sitting-on-top-of-a-wooden-floor-9EH5AkClwZ0",
+    "author": "Luís Feliciano",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      1200,
+      830
+    ]
+  },
+  "images/site/pet-1.jpg": {
+    "source": "https://unsplash.com/photos/bone-shaped-dog-treats-pattern-w6elADh_jww",
+    "author": "okeykat",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      1200,
+      798
+    ]
+  },
+  "images/site/crafts-1.jpg": {
+    "source": "https://unsplash.com/photos/a-collection-of-assorted-paintbrushes-in-a-container-sjsT8VDkN28",
+    "author": "Tasha Kostyuk",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      1200,
+      900
+    ]
+  },
+  "images/site/kitchen-1-720.jpg": {
+    "source": "https://unsplash.com/photos/various-kitchen-utensils-hanging-on-a-rack-6opeXy387bE",
+    "author": "Margo Evardson",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      720,
+      480
+    ],
+    "derived_from": "images/site/kitchen-1.jpg"
+  },
+  "images/site/outdoor-1-720.jpg": {
+    "source": "https://unsplash.com/photos/white-yellow-and-blue-dome-tent-near-green-hammock-RMicIhNOOIg",
+    "author": "Laura Pluth",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      720,
+      480
+    ],
+    "derived_from": "images/site/outdoor-1.jpg"
+  },
+  "images/site/tools-1-720.jpg": {
+    "source": "https://unsplash.com/photos/various-woodworking-tools-neatly-arranged-on-a-dark-wall-WWLuyDP3t1U",
+    "author": "Minh Đức",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      720,
+      480
+    ],
+    "derived_from": "images/site/tools-1.jpg"
+  },
+  "images/site/garden-1-720.jpg": {
+    "source": "https://unsplash.com/photos/a-row-of-yellow-garden-tools-sitting-on-top-of-a-wooden-floor-9EH5AkClwZ0",
+    "author": "Luís Feliciano",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      720,
+      498
+    ],
+    "derived_from": "images/site/garden-1.jpg"
+  },
+  "images/site/pet-1-720.jpg": {
+    "source": "https://unsplash.com/photos/bone-shaped-dog-treats-pattern-w6elADh_jww",
+    "author": "okeykat",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      720,
+      479
+    ],
+    "derived_from": "images/site/pet-1.jpg"
+  },
+  "images/site/crafts-1-720.jpg": {
+    "source": "https://unsplash.com/photos/a-collection-of-assorted-paintbrushes-in-a-container-sjsT8VDkN28",
+    "author": "Tasha Kostyuk",
+    "license": "Unsplash License (free commercial use, no permission needed), https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      720,
+      540
+    ],
+    "derived_from": "images/site/crafts-1.jpg"
+  },
+  "images/site/og-card.jpg": {
+    "source": "own work: GSA LLC link-preview card, drawn 2026-12-17 with the site's Archivo font (SIL OFL)",
+    "author": "GSA LLC",
+    "license": "Own work. The six photos in it are under the Unsplash License, https://unsplash.com/license",
+    "downloaded": "2026-12-17",
+    "size": [
+      1200,
+      630
+    ],
+    "derived_from": [
+      "images/site/kitchen-1.jpg",
+      "images/site/outdoor-1.jpg",
+      "images/site/tools-1.jpg",
+      "images/site/garden-1.jpg",
+      "images/site/pet-1.jpg",
+      "images/site/crafts-1.jpg"
+    ]
+  }
+}
